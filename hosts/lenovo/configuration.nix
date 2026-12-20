@@ -33,13 +33,13 @@
 
   # Enable networking
   networking = {
-    resolvconf.enable = false;
+    # resolvconf.enable = false;
     networkmanager = {
       enable = true;
-      insertNameservers = [
-        "9.9.9.9"
-        "1.1.1.1"
-      ];
+      # insertNameservers = [
+      #   "9.9.9.9"
+      #   "1.1.1.1"
+      # ];
     };
     firewall.enable = false;
   };
